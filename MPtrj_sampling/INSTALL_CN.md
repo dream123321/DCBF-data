@@ -4,9 +4,9 @@
 
 ## 轻量包的范围
 
-轻量包保留论文图、原始指标、索引、选样和评价代码、八个归档势函数（七个 206,019 帧 ZBL 子集模型 + 全量 F20 `Full.sus2` 无 ZBL 参照模型）、训练配置与 [DIRECT 对称化试验](DIRECT_symmetry.md)。不含原始结构、派生子集或大型特征缓存。下文关于大型数据文件位置、内存和完整重算的说明适用于自行补齐外部输入后的目录。只复算评分和重绘论文图不需要这些大文件。DIRECT 的跨平台差异及其数值结果已在 README 和 DIRECT_symmetry.md 中公开说明，正式排名仍使用 xill 归档索引。此外，WSL 复跑中 `QUESTS` 与归档索引重合 206,018 / 206,019 帧（第 293 分片内 `131574` 与 `131570` 两帧原子数、晶格和排序后坐标完全重合，属于浮点并列）；其余 `DCBF`、`CALM`、`MaxVol`、`FPS`、`Random` 均逐帧 100% 一致。
+轻量包保留论文图、原始指标、索引、选样和评价代码、八个归档势函数（七个 206,019 帧子集模型 + 全量 F20 `Full.sus2` 参照模型）、训练配置与 [DIRECT 对称化试验](DIRECT_symmetry.md)。不含原始结构、派生子集或大型特征缓存。下文关于大型数据文件位置、内存和完整重算的说明适用于自行补齐外部输入后的目录。只复算评分和重绘论文图不需要这些大文件。DIRECT 的跨平台差异及其数值结果已在 README 和 DIRECT_symmetry.md 中公开说明，正式排名仍使用 xill 归档索引。此外，WSL 复跑中 `QUESTS` 与归档索引重合 206,018 / 206,019 帧（第 293 分片内 `131574` 与 `131570` 两帧原子数、晶格和排序后坐标完全重合，属于浮点并列）；其余 `DCBF`、`CALM`、`MaxVol`、`FPS`、`Random` 均逐帧 100% 一致。
 
-核验归档模型时执行 `python -m pip install -r requirements-training.txt` 和 `python training/train.py verify`。逐个模型的训练步数、结构提取与 MPI 命令见 [训练说明](training/README.md)。打包需要同时安装此依赖和快速复现依赖。
+核验归档模型时执行 `python -m pip install -r requirements-training.txt` 和 `python training/train.py verify`。各模型的核验、结构提取与训练命令见 [训练说明](training/README.md)。打包需要同时安装此依赖和快速复现依赖。
 
 ## 先运行论文图
 

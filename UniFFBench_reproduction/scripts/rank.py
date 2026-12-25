@@ -32,7 +32,6 @@ def load_metrics() -> pd.DataFrame:
             "run": m["label"],
             "method": m["method"],
             "frames": m["frames"],
-            "zbl_enabled": m["zbl_enabled"],
             "sha256": m["sha256"],
         }
         th = st["subsets"]["test_heldout"]
@@ -127,7 +126,7 @@ def main() -> None:
     cols = ["rank", "Borda", "static_rank", "UniFFBench_rank", "MinMax_rank", "E", "F", "MD", "rho_bin", "RDF50", "Born"]
     print("=== 8 models (7 subset + Full) ===")
     print(r8[cols].round(4).to_string())
-    print("\n=== 7 subset models (206,019 frames, ZBL) ===")
+    print("\n=== 7 subset models (206,019 frames) ===")
     print(r7[cols].round(4).to_string())
 
 

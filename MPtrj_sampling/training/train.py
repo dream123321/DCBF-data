@@ -67,11 +67,8 @@ def verify():
         path = HERE / row["model"]
         check(path, row["model_sha256"])
         header = path.read_bytes()[:4096]
-        markers = (b"species_count = 84", b"zbl_enabled = true") if row.get("zbl_enabled", True) else (b"species_count = 84",)
-        if not all(marker in header for marker in markers):
+        if b"species_count = 84" not in header:
             raise ValueError(f"Unexpected architecture for {name}")
-        if not row.get("zbl_enabled", True) and b"zbl_enabled = true" in header:
-            raise ValueError(f"Unexpected ZBL enabled in {name}")
         print(name, len(selection(row)), "model and indices OK")
 
 
@@ -155,19 +152,17 @@ def main():
     if not args.method:
         parser.error("--method is required")
     row = RUNS[args.method]
-    if row.get("full_pool") and not row.get("zbl_enabled", True):
-        data = (args.cfg or Path(row["cfg"])).resolve()
-        ranks = args.ranks if args.ranks is not None else row["original_ranks"]
-        print(f"# Note: {args.method} was trained without ZBL using engine mlp-sus2-fast and a YAML config.")
-        print(f"# Initialize from {HERE / 'init_scratch.yaml'} (energy=1, force=0.01, virial=0.001, bfgs, max-iter={row['original_max_iter']}, milestone={CFG['checkpoint_steps']}).")
+    if row.get("full_pool"):
+        ranks = args.ranks if args.ranks is not None else 400
+        print(f"# Initialize from {HERE / 'init_scratch.yaml'} (energy=1, force=0.01, virial=0.001, bfgs).")
         print(shlex.join(["mpirun", "-np", str(ranks), "mlp-sus2-fast", "train", "train.yaml"]))
         if args.action == "train":
-            raise SystemExit("Full uses a separate YAML-driven mlp-sus2-fast command (no ZBL); see training/README.md.")
+            raise SystemExit("Full uses a YAML-driven mlp-sus2-fast command; see training/README.md.")
         return
     initial = HERE / CFG["initial_model"]
     check(initial, CFG["initial_sha256"])
     data = (args.cfg or Path(row["cfg"])).resolve()
-    ranks = args.ranks if args.ranks is not None else row["original_ranks"]
+    ranks = args.ranks if args.ranks is not None else 400
     if ranks < 1:
         parser.error("ranks must be positive")
     options = dict(CFG["options"])

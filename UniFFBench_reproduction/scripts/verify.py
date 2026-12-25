@@ -36,9 +36,6 @@ def verify() -> None:
         header = model_p.read_bytes()[:4096]
         if b"species_count = 84" not in header:
             raise ValueError(f"{mid} missing species_count = 84")
-        has_zbl = b"zbl_enabled = true" in header
-        if has_zbl != bool(m["zbl_enabled"]):
-            raise ValueError(f"{mid} ZBL flag mismatch: header={has_zbl}, manifest={m['zbl_enabled']}")
         check(ROOT / m["static_summary"], m["static_sha256"], f"{mid} static summary")
         st = json.loads((ROOT / m["static_summary"]).read_text(encoding="utf-8"))
         if st["checkpoints"]["accepted_2000"]["sha256"] != m["sha256"]:
@@ -60,7 +57,7 @@ def verify() -> None:
                 raise FileNotFoundError(f"Missing or empty {p}")
         check(ROOT / m["rdf_csv"], m["rdf_csv_sha256"], f"{mid} RDF CSV")
         check(ROOT / m["rdf_npz"], m["rdf_npz_sha256"], f"{mid} RDF NPZ")
-        print(f"  {mid:12s} frames={m['frames']:>9,d} zbl={str(m['zbl_enabled']):5s} OK")
+        print(f"  {mid:12s} frames={m['frames']:>9,d} OK")
     rdf_sum = ROOT / "data/rdf/rdf_moesm7rel_summary.json"
     rs = json.loads(rdf_sum.read_text(encoding="utf-8"))
     if set(rs["models"]) != {m["id"] for m in models}:

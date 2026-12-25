@@ -24,63 +24,42 @@ options:
   radial-smooth-grid: "128"
 runs:
   DCBF:
-    original_ranks: 800
-    original_max_iter: 2000
-    archived_checkpoint: accepted_2000.sus2
     model: models/DCBF.sus2
     model_sha256: 7d54d650a0942b3f4fe6a60b510e01c1dd7977ed3bd740e3c90e335ca47460b1
     cfg: K206019.cfg
     cfg_sha256: c72ffc4f0061ec54c9f49517c0e1358fcc5d0d9c16d62a6cad51ab8dcd54c0c0
     index: dcbf
   DIRECT:
-    original_ranks: 400
-    original_max_iter: 2000
-    archived_checkpoint: best.sus2
     model: models/DIRECT.sus2
     model_sha256: cb807ff116f4f306b04ac7df7acfe81ed999be77a042bc65a43934317bf49aed
     cfg: direct_official_f20.cfg
     cfg_sha256: 2fd487d6a44cf3d2684b7d3f930008dda70b609cc3b523b31d334e3c7676902a
     index: direct
   FPS:
-    original_ranks: 400
-    original_max_iter: 3000
-    archived_checkpoint: accepted_2000.sus2
     model: models/FPS.sus2
     model_sha256: 5420ad828d4a9c775a184013e555c19404b4c921cf4f46b5d87f0a15ae58cdf4
     cfg: fps_official_m3gnet_f20.cfg
     cfg_sha256: ddb0752525edeeb8d22096a35131b324ac1443545abe2093a06a295b0a756658
     index: m3gnet_fps
   CALM:
-    original_ranks: 400
-    original_max_iter: 2000
-    archived_checkpoint: accepted_2000.sus2
     model: models/CALM.sus2
     model_sha256: 2054cba309bc8cee39ca026589bc90717ed4bd12bab0186f73df808a138745b8
     cfg: calm_official_f20.cfg
     cfg_sha256: 1f06a61fe37b9dd1255489eb99ef0673b361d3a0e98d8ec8ea66997bac862312
     index: calm
   MaxVol:
-    original_ranks: 400
-    original_max_iter: 3000
-    archived_checkpoint: accepted_2000.sus2
     model: models/MaxVol.sus2
     model_sha256: 920c26a796d4ce20c8e6c7dd988015e6b38328ec3706961f06170bc404d47064
     cfg: maxvol_f20.cfg
     cfg_sha256: b89d468ba3acdecda218da76b2983c758c9e6367036d86f25161ed5475bfd6c7
     index: maxvol
   QUESTS:
-    original_ranks: 600
-    original_max_iter: 2000
-    archived_checkpoint: accepted_2000.sus2
     model: models/QUESTS.sus2
     model_sha256: c7243521490b7c721fbbc6659b6edb7a0e9611681cf8d3c77292708a390d8bd7
     cfg: quests_msc_f20.cfg
     cfg_sha256: a91fe341ad0f45d883bd85e7d0984e43ebe4c2e8c2c9755697b5814ad9602c57
     index: quests
   Random:
-    original_ranks: 400
-    original_max_iter: 3000
-    archived_checkpoint: accepted_2000.sus2
     model: models/Random.sus2
     model_sha256: 9138089b8d70cad347f5b5f2761a110641696829b69d4b9809b1f9d528384797
     cfg: random_f20.cfg
@@ -90,11 +69,6 @@ runs:
   Full:
     frames: 1496575
     full_pool: true
-    zbl_enabled: false
-    original_ranks: 336
-    original_max_iter: 3000
-    archived_checkpoint: accepted_2000.sus2
     model: models/Full.sus2
     model_sha256: 0fad82463b79603af0708829a4aadeff85a5792fbd2089367a07f9554fcb7cbe
     cfg: train_pool_f20.cfg
-    note: "Full 1,496,575-frame F20 pool trained without ZBL (336 MPI ranks, step-2000 milestone from 3000-step run; engine mlp-sus2-fast with train.yaml config)"

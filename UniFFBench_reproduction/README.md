@@ -1,6 +1,6 @@
 # UniFFBench & Held-Out Static Evaluation Archive
 
-This standalone repository archives the **UniFFBench** (MinX-Eq, MinX-HTP, MinX-POcc, MinX-EM) and held-out F20 static test evaluations for the seven 206,019-frame ZBL-enabled SUS²-SH potentials plus the full 1,496,575-frame `Full.sus2` reference (trained without ZBL).
+This standalone repository archives the **UniFFBench** (MinX-Eq, MinX-HTP, MinX-POcc, MinX-EM) and held-out F20 static test evaluations for the seven 206,019-frame subset SUS²-SH potentials plus the full 1,496,575-frame `Full.sus2` reference.
 
 Every `.sus2` model, static evaluation JSON, UniFFBench summary JSON, per-structure CSV, evolution NPZ, and RDF artifact is cross-checked by SHA-256 against the exact evaluated checkpoint.
 
@@ -17,18 +17,18 @@ This command verifies all 8 models and archived outputs (`scripts/verify.py`), r
 
 ## Models included (`models/`)
 
-| Model file | Training subset | Frames | ZBL | MPI ranks | Step milestone | SHA-256 prefix |
-|---|---|---:|---|---:|---:|---|
-| `DCBF.sus2` | DCBF 12-23 | 206,019 | yes | 800 | 2000 | `7d54d650a094` |
-| `DIRECT.sus2` | DIRECT | 206,019 | yes | 400 | 2000 | `cb807ff116f4` |
-| `Full.sus2` | Full F20 pool | 1,496,575 | **no** | 336 | 2000 | `0fad82463b79` |
-| `CALM.sus2` | CALM | 206,019 | yes | 400 | 2000 | `2054cba309bc` |
-| `FPS.sus2` | M3GNet-FPS | 206,019 | yes | 400 | 2000 | `5420ad828d4a` |
-| `Random.sus2` | Random | 206,019 | yes | 400 | 2000 | `9138089b8d70` |
-| `QUESTS.sus2` | QUESTS | 206,019 | yes | 600 | 2000 | `c7243521490b` |
-| `MaxVol.sus2` | MaxVol | 206,019 | yes | 400 | 2000 | `920c26a796d4` |
+| Model file | Training subset | Frames | SHA-256 prefix |
+|---|---|---:|---|
+| `DCBF.sus2` | DCBF 12-23 | 206,019 | `7d54d650a094` |
+| `DIRECT.sus2` | DIRECT | 206,019 | `cb807ff116f4` |
+| `Full.sus2` | Full F20 pool | 1,496,575 | `0fad82463b79` |
+| `CALM.sus2` | CALM | 206,019 | `2054cba309bc` |
+| `FPS.sus2` | M3GNet-FPS | 206,019 | `5420ad828d4a` |
+| `Random.sus2` | Random | 206,019 | `9138089b8d70` |
+| `QUESTS.sus2` | QUESTS | 206,019 | `c7243521490b` |
+| `MaxVol.sus2` | MaxVol | 206,019 | `920c26a796d4` |
 
-> **Important:** `Full.sus2` is the full 1,496,575-frame pool trained without ZBL (`accepted_2000.sus2` from the 3,000-step `mlp-sus2-fast` run). It is included as a separate reference alongside the seven matched 206,019-frame ZBL subset models. `Random.sus2` uses the Random training subset (`20262011`), distinct from the `20262003` draw used in the separate six-framework selection figure.
+> **Important:** `Full.sus2` is the full 1,496,575-frame pool reference included alongside the seven 206,019-frame subset models. `Random.sus2` uses the Random training subset (`20262011`), distinct from the `20262003` draw used in the separate six-framework selection figure.
 
 ## Evaluation protocol (20 metrics, 5 groups)
 

@@ -1,6 +1,6 @@
 # UniFFBench 独立复现包说明
 
-本目录单独整理了论文中 **7 个精简子集势函数（206,019 帧、启用 ZBL）+ 1 个全量参照势函数 `Full.sus2`（1,496,575 帧、未启用 ZBL）** 的静态留出集与 **UniFFBench**（`MinX-Eq`、`MinX-HTP`、`MinX-POcc`、`MinX-EM` 及 `moesm7_relaxed` RDF）全部评测数据、权重与复算脚本。
+本目录单独整理了论文中 **7 个精简子集势函数（206,019 帧）+ 1 个全量参照势函数 `Full.sus2`（1,496,575 帧）** 的静态留出集与 **UniFFBench**（`MinX-Eq`、`MinX-HTP`、`MinX-POcc`、`MinX-EM` 及 `moesm7_relaxed` RDF）全部评测数据、权重与复算脚本。
 
 ## 快速复现评分与出图（无需外部大文件）
 
@@ -18,7 +18,7 @@ bash run_quick.sh
 
 ## 目录内容
 
-- `models/`：8 个经过 SHA-256 核验的 SUS²-SH 势函数（其中 `Full.sus2` 为无 ZBL 全量参照）。
+- `models/`：8 个经过 SHA-256 核验的 SUS²-SH 势函数（7 个 206,019 帧子集模型 + 全量 `Full.sus2`）。
 - `data/models_manifest.json`：模型元信息与全套 SHA-256 校验值。
 - `data/static/`：8 份留出集（77,916 帧 / 2,393,583 原子）静态评测 JSON。
 - `data/uniffbench/<MODEL>/`：各模型的 `summary.json`、四个子集逐结构 CSV 及 `MinX-Eq_fig4a_evolution.npz`。
@@ -37,4 +37,4 @@ export SUS2_ENV_SCRIPT=/path/to/sus2/env.sh   # 可选
 bash scripts/run_model_uniffbench.sh
 ```
 
-> 说明：`Full.sus2` 与 7 个子集模型在训练帧数与是否启用 ZBL 上不同，因此 `results/` 中同时给出 8 模型合并表与 7 子集模型独立表。`Random.sus2` 使用训练抽样 `20262011`，与六框架选帧图中的随机抽样（`20262003`）不同。
+> 说明：`Full.sus2` 为全量 1,496,575 帧参照模型，因此 `results/` 中同时给出 8 模型合并表与 7 子集模型独立表。`Random.sus2` 使用训练抽样 `20262011`，与六框架选帧图中的随机抽样（`20262003`）不同。

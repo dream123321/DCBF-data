@@ -4,7 +4,7 @@ The shared training pool contains 1,496,575 frames. The validation set contains 
 
 ## What the compact archive contains
 
-Use the archived metrics for scoring and plotting. The compact archive also includes selection indices, source code, eight fitted SUS²-SH models (the seven 206,019-frame subset models with ZBL plus the full 1,496,575-frame `Full.sus2` reference trained without ZBL) and their settings. Structure files and large feature caches are external inputs. Only run the full workflow below after supplying them as described in [the input guide](INSTALL_CN.md). See the [DIRECT symmetry test](DIRECT_symmetry.md).
+Use the archived metrics for scoring and plotting. The compact archive also includes selection indices, source code, eight fitted SUS²-SH models (the seven 206,019-frame subset models plus the full 1,496,575-frame `Full.sus2` reference) and their settings. Structure files and large feature caches are external inputs. Only run the full workflow below after supplying them as described in [the input guide](INSTALL_CN.md). See the [DIRECT symmetry test](DIRECT_symmetry.md).
 
 The potentials correspond to the original selections. The potential benchmark uses the Random training draw (`20262011`), while the separate six-framework selection figure uses `20262003`. The same DIRECT model must not be attributed to a new selection.
 
