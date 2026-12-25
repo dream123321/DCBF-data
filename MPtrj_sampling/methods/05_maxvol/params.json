@@ -1,0 +1,14 @@
+{
+  "method": "SUS2-MaxVol",
+  "descriptor_store": "../data/descriptor_store_f20",
+  "output": "../output/maxvol/selected_indices.npy",
+  "pool_frames": 1496575,
+  "k": 206019,
+  "n_species": 84,
+  "basis_dim": 16,
+  "maxvol_tol": 1.001,
+  "maxvol_max_swaps": 300,
+  "reg_lambda": 0.001,
+  "basis": "[1, standardized two-body(3), standardized three-body(12)]"
+}
+

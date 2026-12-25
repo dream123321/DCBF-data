@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+src/__pycache__/
+config/paths.env
+results/full/
+
+methods/output/
+methods/data/
+results/reference/
+results/fresh/
+*.so
+.venv-*/
+data/datasets/
+work/
+results/sym*/
+*.part

@@ -1,0 +1,38 @@
+{
+  "pool_frames": 1496575,
+  "force_cutoff_eV_per_A": 20.0,
+  "budget": 206019,
+  "index_base": 0,
+  "methods": {
+    "dcbf": {
+      "path": "data/selected_indices/dcbf.npy",
+      "frames": 206019,
+      "sha256": "ba8c03b490c665281ba431fbf0460d7f4acca36bc01e4b1e432651241d3deaab"
+    },
+    "quests": {
+      "path": "data/selected_indices/quests.npy",
+      "frames": 206019,
+      "sha256": "b21e169141fcf3c95c9dc70e9f93bc1b8351d6dcf46f8ea791e328f374974ebe"
+    },
+    "calm": {
+      "path": "data/selected_indices/calm.npy",
+      "frames": 206019,
+      "sha256": "f9912ea1aa82b850c705c407bb89e4b8ec211f4bcf5d4feafa866894f3520716"
+    },
+    "direct": {
+      "path": "data/selected_indices/direct.npy",
+      "frames": 206019,
+      "sha256": "67763eb0693c348f1ffe31a455b6303e5a4dc8105f544a782c8373c2b74ccd35"
+    },
+    "maxvol": {
+      "path": "data/selected_indices/maxvol.npy",
+      "frames": 206019,
+      "sha256": "37f404929457854f4637fd447ecfb4ddd5f189ae1917ce5c28f96e80cf1d6b85"
+    },
+    "m3gnet_fps": {
+      "path": "data/selected_indices/m3gnet_fps.npy",
+      "frames": 206019,
+      "sha256": "4a01c1bdc55894d0c8fb8ae8470492d127e32acb545135d512b24f30f1df49d5"
+    }
+  }
+}

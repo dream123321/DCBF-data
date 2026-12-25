@@ -1,0 +1,56 @@
+{
+  "methods": [
+    "DCBF",
+    "QUESTS",
+    "CALM",
+    "DIRECT",
+    "MaxVol",
+    "FPS",
+    "Random"
+  ],
+  "frames_per_method": 206019,
+  "pool_frames": 1496575,
+  "force_cutoff_eV_per_A": 20.0,
+  "frameworks": [
+    "DCBF",
+    "QUESTS",
+    "CALM",
+    "DIRECT",
+    "MaxVol",
+    "FPS"
+  ],
+  "metric_directions": [
+    "higher",
+    "higher",
+    "lower",
+    "higher",
+    "lower",
+    "higher",
+    "higher",
+    "lower",
+    "lower",
+    "lower"
+  ],
+  "constant_metrics_neutral_score": [],
+  "random_seeds": [
+    20262003
+  ],
+  "ranking": [
+    "DCBF",
+    "DIRECT",
+    "FPS",
+    "CALM",
+    "MaxVol",
+    "QUESTS",
+    "Random"
+  ],
+  "score": {
+    "DCBF": 0.7228006268849555,
+    "QUESTS": 0.324820172745119,
+    "CALM": 0.5720553381209453,
+    "DIRECT": 0.6362033285108591,
+    "MaxVol": 0.5519339812588537,
+    "FPS": 0.6344272763001342,
+    "Random": 0.316901768187563
+  }
+}

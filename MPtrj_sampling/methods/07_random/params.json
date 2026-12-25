@@ -1,0 +1,9 @@
+{
+  "method": "Random",
+  "output_template": "../output/random/selected_indices_seed{seed}.npy",
+  "pool_frames": 1496575,
+  "k": 206019,
+  "seeds": [20262003],
+  "rng": "PCG64 via numpy.random.default_rng; choice(replace=False)"
+}
+

@@ -1,0 +1,7 @@
+-r requirements-quick.txt
+scipy>=1.11
+ase>=3.22
+scikit-learn>=1.5
+fastcluster==1.3.0
+quests==2026.2.22
+maml==2026.11.17

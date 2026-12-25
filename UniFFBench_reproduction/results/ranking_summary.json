@@ -1,0 +1,47 @@
+{
+  "weights": {
+    "G0_static": 0.5,
+    "G1_MD_pass": 0.125,
+    "G2_MD_err": 0.125,
+    "G3_fine_struct": 0.125,
+    "G4_elastic": 0.125
+  },
+  "ranking_8models": [
+    "DCBF 12-23",
+    "DIRECT",
+    "Full",
+    "CALM",
+    "M3GNet-FPS",
+    "Random",
+    "QUESTS",
+    "MaxVol"
+  ],
+  "borda_8models": {
+    "DCBF 12-23": 2.6875,
+    "DIRECT": 2.947916666666667,
+    "Full": 4.223958333333334,
+    "CALM": 4.348958333333333,
+    "M3GNet-FPS": 4.661458333333334,
+    "Random": 5.364583333333334,
+    "QUESTS": 5.828125,
+    "MaxVol": 5.9375
+  },
+  "ranking_7subset_models": [
+    "DCBF 12-23",
+    "DIRECT",
+    "CALM",
+    "M3GNet-FPS",
+    "Random",
+    "QUESTS",
+    "MaxVol"
+  ],
+  "borda_7subset_models": {
+    "DCBF 12-23": 2.338541666666667,
+    "DIRECT": 2.65625,
+    "CALM": 3.859375,
+    "M3GNet-FPS": 4.057291666666667,
+    "Random": 4.588541666666666,
+    "QUESTS": 5.098958333333334,
+    "MaxVol": 5.401041666666667
+  }
+}

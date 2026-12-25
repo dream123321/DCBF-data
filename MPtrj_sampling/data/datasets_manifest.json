@@ -1,0 +1,17 @@
+{
+  "force_cutoff_eV_per_A": 20.0,
+  "pool_frames": 1496575,
+  "heldout_frames": 77916,
+  "files": {
+    "train_pool_f20.extxyz": {
+      "frames": 1496575,
+      "bytes": 5544538628,
+      "sha256": "12e5d3ed007a60bc17672f3776f62634a424cfb729e20240949f7d062674e95a"
+    },
+    "test_heldout_f20.extxyz": {
+      "frames": 77916,
+      "bytes": 285466087,
+      "sha256": "6e7a4de6076630c0c39c28331b4296defcf21366b7ef2b1b15db8af7e74ff806"
+    }
+  }
+}

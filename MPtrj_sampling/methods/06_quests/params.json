@@ -1,0 +1,15 @@
+{
+  "method": "QUESTS-MSC",
+  "pool_xyz": "../../data/datasets/train_pool_f20.extxyz",
+  "output": "../output/quests/selected_indices.npy",
+  "pool_frames": 1496575,
+  "k": 206019,
+  "k_neighbors": 32,
+  "cutoff": 5.0,
+  "bandwidth": 0.015,
+  "batch_size": 20000,
+  "n_shards": 1500,
+  "seed": 202606,
+  "cores": 8
+}
+

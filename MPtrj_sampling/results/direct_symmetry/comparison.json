@@ -1,0 +1,80 @@
+{
+  "budget": 206019,
+  "pool": 1496575,
+  "xill_vs_wsl": {
+    "match": 196631,
+    "replaced": 9388,
+    "match_percent": 95.44313873963081,
+    "jaccard_percent": 91.28347732432094,
+    "exact": false
+  },
+  "xill_vs_paper": {
+    "match": 197985,
+    "replaced": 8034,
+    "match_percent": 96.10035967556391,
+    "jaccard_percent": 92.49344788440246,
+    "exact": false
+  },
+  "wsl_vs_paper": {
+    "match": 189053,
+    "replaced": 16966,
+    "match_percent": 91.7648372237512,
+    "jaccard_percent": 84.78283292598157,
+    "exact": false
+  },
+  "shared_by_all": 189053,
+  "projection_max_abs": 3.932965064734617e-14,
+  "nearest_different": 0,
+  "same_partition": true,
+  "children_identical": true,
+  "xill_sha256": "db5cbbc4b87f64b63c6198120be77b3929dadb4e7a39f5e51e6364f232f12419",
+  "wsl_sha256": "677bc67f8c8327c8694b69147fac004738065bbf9db537eba0b05fea02ed18df",
+  "paper_sha256": "67763eb0693c348f1ffe31a455b6303e5a4dc8105f544a782c8373c2b74ccd35",
+  "centers": 440724,
+  "center_max_abs": 3.932965064734617e-14,
+  "splits": 14824,
+  "different_pairs": 0,
+  "reversed_pairs": 830,
+  "ties_at_1e_12": 9388,
+  "max_distance_gap": 1.863093013199091e-15,
+  "exact_ties_both": 2,
+  "second_choice_advantage_max": 0.0,
+  "paper_tree_comparison": {
+    "xill": {
+      "changed_cluster_assignments": 0,
+      "different_representative_centers": 8060,
+      "replacements_with_center_change": 8034,
+      "replacements_without_center_change": 0
+    },
+    "wsl": {
+      "changed_cluster_assignments": 0,
+      "different_representative_centers": 8060,
+      "replacements_with_center_change": 8034,
+      "replacements_without_center_change": 8932
+    }
+  },
+  "secondary_tie_test": {
+    "rule": "lowest F20 ID within 1e-12 absolute of minimum L2 distance",
+    "xill_vs_wsl": {
+      "match": 206019,
+      "replaced": 0,
+      "match_percent": 100.0,
+      "jaccard_percent": 100.0,
+      "exact": true
+    },
+    "xill_vs_paper": {
+      "match": 188920,
+      "replaced": 17099,
+      "match_percent": 91.70028007125556,
+      "jaccard_percent": 84.67268440914673,
+      "exact": false
+    },
+    "wsl_vs_paper": {
+      "match": 188920,
+      "replaced": 17099,
+      "match_percent": 91.70028007125556,
+      "jaccard_percent": 84.67268440914673,
+      "exact": false
+    }
+  }
+}

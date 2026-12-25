@@ -1,0 +1,14 @@
+{
+  "method": "DIRECT",
+  "features_npy": "../data/m3gnet_128d_pool.npy",
+  "split_npz": "../data/f20_split_index.npz",
+  "mask_key": "orig_pool_keep_mask",
+  "output": "../output/direct/selected_indices.npy",
+  "k": 206019,
+  "standardize": true,
+  "pca_weighting_pcs": true,
+  "birch_threshold_init": 0.032,
+  "selection_k_per_cluster": 1,
+  "selection_criterion": "center"
+}
+

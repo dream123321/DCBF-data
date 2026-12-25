@@ -1,0 +1,17 @@
+{
+  "method": "CALM",
+  "shards_dir": "../data/grace_shards",
+  "split_npz": "../data/f20_split_index.npz",
+  "artifact_npz": "../data/gmm_artifacts.npz",
+  "output": "../output/calm/selected_indices.npy",
+  "k": 206019,
+  "n_shards": 144,
+  "model": "GRACE-1L-OMAT-large-ft-E",
+  "descriptor_dim": 130,
+  "strategy": "calm-greedy",
+  "mode": "additive",
+  "gamma_min": 0.0,
+  "update_target": 1.25,
+  "alphas": "official DEFAULT_ALPHAS"
+}
+

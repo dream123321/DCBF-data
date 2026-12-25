@@ -1,0 +1,4 @@
+*.npz -text
+*.sus2 -text
+*.sh text eol=lf
+*.py text eol=lf

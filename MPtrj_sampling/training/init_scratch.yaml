@@ -1,0 +1,23 @@
+schema_version: 1
+model:
+  kind: coordination-effect
+  species_count: 84
+  l_max: 4
+  radial_channels: 6
+  neighbor_cutoff: 6.0
+  radial:
+    basis: chebyshev-sss
+    basis_size: 8
+    warp_sharing: pair
+  coordination:
+    channels: 3
+    body_order: 4
+    channel_coupling: cross
+  interaction:
+    channels: 3
+    body_order: 4
+    channel_coupling: diagonal
+  readout:
+    element_mode: per-element
+output:
+  model: seed_scratch_raw.sus2

@@ -1,0 +1,14 @@
+tensorflow==2.21.0
+tf_keras==2.21.0
+scipy
+matscipy
+numpy<3
+sympy
+pandas<3
+ase
+PyYAML>=6.0.2
+tqdm
+requests
+questionary>=2.0
+rich>=13.0
+scikit-learn>=1.1

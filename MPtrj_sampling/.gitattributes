@@ -1,0 +1,9 @@
+*.npy -text
+*.npz -text
+*.xyz -text
+*.cfg -text
+*.bin -text
+*.extxyz -text
+*.sus2 -text
+*.yaml text eol=lf
+*.sh text eol=lf
